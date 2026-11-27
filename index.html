@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>فرم ورود و ثبت نام</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="border-shell">
+        <main class="auth-card" id="authCard">
+            <div class="curved-shape" aria-hidden="true"></div>
+            <div class="curved-shape2" aria-hidden="true"></div>
+
+            <!-- ورود -->
+            <section class="form-box login" aria-label="ورود">
+                <h1 class="form-title">ورود</h1>
+                <form id="loginForm">
+                    <div class="input-box">
+                        <input type="text" id="loginUsername" name="username" placeholder=" " required
+                            autocomplete="username" />
+                        <label for="loginUsername">نام کاربری</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" id="loginPassword" name="password" placeholder=" " required
+                            autocomplete="current-password" />
+                        <label for="loginPassword">رمز عبور</label>
+                    </div>
+                    <button type="submit" class="btn-submit">ورود</button>
+                    <p class="switch-row">
+                        حساب نداری؟
+                        <button type="button" class="switch-btn" id="toRegister">ثبت‌نام</button>
+                    </p>
+                </form>
+            </section>
+
+            <aside class="info-content login" aria-hidden="false">
+                <h2 class="gold-heading">خوش<br /><em>برگشتی!</em></h2>
+                <p class="info-copy">وارد شو و از همان‌جا که مانده بودی ادامه بده.</p>
+            </aside>
+
+            <!-- ثبت‌نام -->
+            <section class="form-box register" aria-label="ساخت حساب" inert>
+                <h1 class="form-title">ثبت‌نام</h1>
+                <form id="registerForm">
+                    <div class="input-box">
+                        <input type="text" id="regUsername" name="username" placeholder=" " required
+                            autocomplete="username" />
+                        <label for="regUsername">نام کاربری</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="email" id="regEmail" name="email" placeholder=" " required autocomplete="email" />
+                        <label for="regEmail">ایمیل</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" id="regPassword" name="password" placeholder=" " required
+                            autocomplete="new-password" />
+                        <label for="regPassword">رمز عبور</label>
+                    </div>
+                    <button type="submit" class="btn-submit">ساخت حساب</button>
+                    <p class="switch-row">
+                        قبلاً ثبت‌نام کردی؟
+                        <button type="button" class="switch-btn" id="toLogin">ورود</button>
+                    </p>
+                </form>
+            </section>
+
+            <aside class="info-content register" aria-hidden="true">
+                <h2 class="gold-heading"><em>خوش ومدی!</em></h2>
+                <p class="info-copy">در چند ثانیه حساب خودت را بساز.</p>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
