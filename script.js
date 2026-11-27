@@ -78,7 +78,7 @@ document.getElementById('registerForm').addEventListener('submit', (e) => {
   if (!validateForm(e.target)) return;
   e.target.reset();
   setAuthMode(false);
-  showSuccess('حساب با موفقیت ساخته شد . حالا وارد شو✅')
+  showSuccess('حساب با موفقیت ساخته شد.حالا وارد شو✅')
 });
 document.querySelectorAll('.input-box input').forEach((input) => {
   input.addEventListener('input', () => {
