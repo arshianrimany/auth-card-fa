@@ -23,11 +23,12 @@
             <!-- ورود -->
             <section class="form-box login" aria-label="ورود">
                 <h1 class="form-title">ورود</h1>
-                <form id="loginForm">
+                <form id="loginForm" novalidate>
                     <div class="input-box">
                         <input type="text" id="loginUsername" name="username" placeholder=" " required
                             autocomplete="username" />
                         <label for="loginUsername">نام کاربری</label>
+                        <p class="error-msg" aria-live="polite"></p>
                     </div>
                     <div class="input-box has-toggle">
                         <input type="password" id="loginPassword" name="password" placeholder=" " required
@@ -41,6 +42,7 @@
                                 <line class="slash" x1="3" y1="3" x2="21" y2="21" />
                             </svg>
                         </button>
+                        <p class="error-msg" aria-live="polite"></p>
                     </div>
                     <button type="submit" class="btn-submit">ورود</button>
                     <p class="switch-row">
@@ -58,18 +60,20 @@
             <!-- ثبت‌نام -->
             <section class="form-box register" aria-label="ساخت حساب" inert>
                 <h1 class="form-title">ثبت‌نام</h1>
-                <form id="registerForm">
+                <form id="registerForm" novalidate>
                     <div class="input-box">
-                        <input type="text" id="regUsername" name="username" placeholder=" " required
+                        <input type="text" id="regUsername" name="username" placeholder=" " required minlength="3"
                             autocomplete="username" />
                         <label for="regUsername">نام کاربری</label>
+                        <p class="error-msg" aria-live="polite"></p>
                     </div>
                     <div class="input-box">
                         <input type="email" id="regEmail" name="email" placeholder=" " required autocomplete="email" />
                         <label for="regEmail">ایمیل</label>
+                        <p class="error-msg" aria-live="polite"></p>
                     </div>
-                    <div class="input-box">
-                        <input type="password" id="regPassword" name="password" placeholder=" " required
+                    <div class="input-box has-toggle">
+                        <input type="password" id="regPassword" name="password" placeholder=" " required minlength="8"
                             autocomplete="new-password" />
                         <label for="regPassword">رمز عبور</label>
                         <button type="button" class="toggle-pass" aria-label="نمایش رمز عبور">
@@ -80,6 +84,7 @@
                                 <line class="slash" x1="3" y1="3" x2="21" y2="21" />
                             </svg>
                         </button>
+                        <p class="error-msg" aria-live="polite"></p>
                     </div>
                     <button type="submit" class="btn-submit">ساخت حساب</button>
                     <p class="switch-row">
@@ -90,7 +95,7 @@
             </section>
 
             <aside class="info-content register" aria-hidden="true">
-                <h2 class="gold-heading"><em>خوش ومدی!</em></h2>
+                <h2 class="gold-heading"><em>خوش اومدی!</em></h2>
                 <p class="info-copy">در چند ثانیه حساب خودت را بساز.</p>
             </aside>
         </main>

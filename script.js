@@ -15,16 +15,6 @@ function setAuthMode(isRegister) {
 document.getElementById('toRegister').addEventListener('click', () => setAuthMode(true));
 document.getElementById('toLogin').addEventListener('click', () => setAuthMode(false));
 
-document.getElementById('loginForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  e.target.reset();
-});
-
-document.getElementById('registerForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  e.target.reset();
-  setAuthMode(false);
-});
 
 document.querySelectorAll('.toggle-pass').forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -37,5 +27,62 @@ document.querySelectorAll('.toggle-pass').forEach((btn) => {
       'aria-label',
       isHidden ? 'مخفی کردن رمز عبور' : 'نمایش رمز عبور'
     );
+  });
+});
+
+function getErrorMessage(input) {
+  const v = input.validity;
+
+  if (v.valueMissing) {
+    return 'این فیلد نباید خالی باشد.';
+  }
+
+  if (v.typeMismatch) {
+    return 'ایمیل را درست وارد کن، مثل name@gmail.com';
+  }
+
+  if (v.tooShort) {
+    return `حداقل ${input.minLength} کاراکتر وارد کن.`;
+  }
+
+  return '';
+}
+function showError(input) {
+  const message = getErrorMessage(input);
+  const errorBox = input.parentElement.querySelector('.error-msg');
+
+  errorBox.textContent = message;
+  input.parentElement.classList.toggle('has-error', message !== '');
+
+  return message === '';
+}
+function validateForm(form) {
+  let allValid = true;
+
+  form.querySelectorAll('input').forEach((input) => {
+    if (!showError(input)) {
+      allValid = false;
+    }
+  });
+
+  return allValid;
+}
+document.getElementById('loginForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (!validateForm(e.target)) return;
+  e.target.reset();
+});
+
+document.getElementById('registerForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (!validateForm(e.target)) return;
+  e.target.reset();
+  setAuthMode(false);
+});
+document.querySelectorAll('.input-box input').forEach((input) => {
+  input.addEventListener('input', () => {
+    if (input.parentElement.classList.contains('has-error')) {
+      showError(input);
+    }
   });
 });

@@ -391,3 +391,16 @@ body {
     transition-delay: 0ms !important;
   }
 }
+
+.error-msg {
+  position: absolute;
+  top: calc(100% + 3px);
+  right: 0;
+  font-size: 11.5px;
+  line-height: 1;
+  color: #f87171;
+}
+
+.input-box.has-error input {
+  border-bottom-color: #f87171;
+}
