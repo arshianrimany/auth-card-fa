@@ -25,3 +25,17 @@ document.getElementById('registerForm').addEventListener('submit', (e) => {
   e.target.reset();
   setAuthMode(false);
 });
+
+document.querySelectorAll('.toggle-pass').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const input = btn.parentElement.querySelector('input');
+    const isHidden = input.type === 'password';
+
+    input.type = isHidden ? 'text' : 'password';
+    btn.classList.toggle('active', isHidden);
+    btn.setAttribute(
+      'aria-label',
+      isHidden ? 'مخفی کردن رمز عبور' : 'نمایش رمز عبور'
+    );
+  });
+});

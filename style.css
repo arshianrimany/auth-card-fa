@@ -191,6 +191,49 @@ body {
   color: var(--accent);
 }
 
+.input-box.has-toggle input {
+  padding-left: 32px;
+}
+
+.toggle-pass {
+  position: absolute;
+  left: 0;
+  bottom: 10px;
+  display: flex;
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  opacity: 0.3;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.toggle-pass:hover,
+.toggle-pass:focus-visible,
+.toggle-pass.active {
+  opacity: 1;
+}
+
+.toggle-pass:hover {
+  color: var(--accent);
+}
+
+.toggle-pass:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.toggle-pass .slash {
+  stroke-dasharray: 26;
+  stroke-dashoffset: 26;
+  transition: stroke-dashoffset 0.25s ease;
+}
+
+.toggle-pass.active .slash {
+  stroke-dashoffset: 0;
+}
+
 .btn-submit {
   width: 100%;
   height: 46px;

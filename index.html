@@ -29,10 +29,18 @@
                             autocomplete="username" />
                         <label for="loginUsername">نام کاربری</label>
                     </div>
-                    <div class="input-box">
+                    <div class="input-box has-toggle">
                         <input type="password" id="loginPassword" name="password" placeholder=" " required
                             autocomplete="current-password" />
                         <label for="loginPassword">رمز عبور</label>
+                        <button type="button" class="toggle-pass" aria-label="نمایش رمز عبور">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+                                <circle cx="12" cy="12" r="3" />
+                                <line class="slash" x1="3" y1="3" x2="21" y2="21" />
+                            </svg>
+                        </button>
                     </div>
                     <button type="submit" class="btn-submit">ورود</button>
                     <p class="switch-row">
@@ -64,6 +72,14 @@
                         <input type="password" id="regPassword" name="password" placeholder=" " required
                             autocomplete="new-password" />
                         <label for="regPassword">رمز عبور</label>
+                        <button type="button" class="toggle-pass" aria-label="نمایش رمز عبور">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+                                <circle cx="12" cy="12" r="3" />
+                                <line class="slash" x1="3" y1="3" x2="21" y2="21" />
+                            </svg>
+                        </button>
                     </div>
                     <button type="submit" class="btn-submit">ساخت حساب</button>
                     <p class="switch-row">
