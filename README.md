@@ -2,7 +2,7 @@
 
 صفحهٔ ورود و ثبت‌نام فارسی (راست‌به‌چپ) با تم دارک و انیمیشن پردهٔ مورب. با HTML، CSS و JavaScript ساده، به‌عنوان پروژهٔ تمرین.
 
-🔗 [نسخهٔ آنلاین، بدون نصب، یه کلیک](https://arshianrimany.github.io/auth-card-fa/)
+🔗 [نسخهٔ آنلاین پروژه](https://arshianrimany.github.io/auth-card-fa/)
 ## پیش‌نمایش
 
 | ورود | ثبت‌نام |
