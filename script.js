@@ -78,6 +78,7 @@ document.getElementById('registerForm').addEventListener('submit', (e) => {
   if (!validateForm(e.target)) return;
   e.target.reset();
   setAuthMode(false);
+  showSuccess('حساب با موفقیت ساخته شد . حالا وارد شو✅')
 });
 document.querySelectorAll('.input-box input').forEach((input) => {
   input.addEventListener('input', () => {
@@ -86,3 +87,13 @@ document.querySelectorAll('.input-box input').forEach((input) => {
     }
   });
 });
+
+const successMsg = document.querySelector('.success-msg');
+function showSuccess(text) {
+  successMsg.textContent = text;
+  successMsg.classList.add('show');
+
+  setTimeout(() => {
+    successMsg.classList.remove('show');
+  }, 4000);
+}
